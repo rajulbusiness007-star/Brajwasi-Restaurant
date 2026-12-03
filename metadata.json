@@ -1,0 +1,6 @@
+{
+  "name": "Artisan Table Restaurant Platform",
+  "description": "Production-ready restaurant website with digital menu, table reservation availability, online order requests, local SEO, and protected owner CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --bg-canvas: #F8F5F0;
+    --ink-primary: #161614;
+    --ink-muted: #57534E;
+    --accent-gold: #C69C53;
+    --accent-sage: #7A8B75;
+    --accent-terracotta: #C86D51;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8F5F0;
+    color: #161614;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Atmospheric warm sage, blush, and amber ambient canvas inspired by contemporary culinary design */
+.culinary-canvas {
+  background-color: #F6F2EB;
+  background-image:
+    radial-gradient(at 12% 10%, rgba(206, 217, 198, 0.72) 0px, transparent 48%),
+    radial-gradient(at 88% 18%, rgba(242, 196, 178, 0.65) 0px, transparent 46%),
+    radial-gradient(at 82% 58%, rgba(244, 199, 134, 0.62) 0px, transparent 50%),
+    radial-gradient(at 16% 68%, rgba(235, 224, 208, 0.78) 0px, transparent 52%),
+    radial-gradient(at 52% 94%, rgba(242, 196, 146, 0.52) 0px, transparent 50%);
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 24px 48px -20px rgba(22, 22, 20, 0.08),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 18px 40px -18px rgba(22, 22, 20, 0.1),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(198, 156, 83, 0.38);
+  box-shadow:
+    0 24px 48px -16px rgba(22, 22, 20, 0.14),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
